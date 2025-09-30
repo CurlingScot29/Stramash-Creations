@@ -1,0 +1,1 @@
+console.log('Stramash v2 placeholder loaded');
